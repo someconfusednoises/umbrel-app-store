@@ -1,0 +1,50 @@
+manifestVersion: 1
+id: alexionut-raft
+category: files
+name: Raft
+version: "0.1.0"
+tagline: Your Umbrel's files and drives, on one rack
+description: >-
+  Raft is a file manager for umbrelOS. Umbrel's storage and every USB drive you plug in sit on
+  one rack: browse, upload, preview photos and films, edit text, zip and share links, with live
+  drive usage on the home screen.
+releaseNotes: >-
+  First release.
+developer: alexionut.ro
+website: https://share.alexionut.ro
+dependencies: []
+repo: ""
+support: ""
+port: 7422
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: alexionut.ro
+submission: ""
+icon: https://share-alexionut.vercel.app/icon.png?v=2
+widgets:
+  - id: "drives"
+    type: "four-stats"
+    refresh: "5s"
+    endpoint: "web:80/api/widgets/stats"
+    link: ""
+    example:
+      type: "four-stats"
+      link: ""
+      items:
+        - { title: "Umbrel", text: "94 GB", subtext: "liber" }
+        - { title: "TF_06", text: "588 GB", subtext: "liber" }
+        - { title: "Seagate", text: "675 GB", subtext: "liber" }
+        - { title: "Extreme SSD", text: "880 GB", subtext: "liber" }
+  - id: "drive-gauges"
+    type: "two-stats-with-guage"
+    refresh: "6s"
+    endpoint: "web:80/api/widgets/gauges"
+    link: ""
+    example:
+      type: "two-stats-with-guage"
+      link: ""
+      items:
+        - { title: "TF_06", text: "41%", progress: 0.41 }
+        - { title: "Seagate", text: "33%", progress: 0.33 }
