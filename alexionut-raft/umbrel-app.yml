@@ -2,14 +2,18 @@ manifestVersion: 1
 id: alexionut-raft
 category: files
 name: Raft
-version: "0.1.0"
+version: "0.2.0"
 tagline: Your Umbrel's files and drives, on one rack
 description: >-
   Raft is a file manager for umbrelOS. Umbrel's storage and every USB drive you plug in sit on
   one rack: browse, upload, preview photos and films, edit text, zip and share links, with live
   drive usage on the home screen.
 releaseNotes: >-
-  First release.
+  English is now the default language, with Romanian in Settings. A new Settings panel holds the
+  theme (System, Light or Dark), default view and sort, thumbnail size, hidden files, share link
+  defaults, trash retention and effects. Deleting moves items to a per-drive Trash with Undo.
+  The console shows only the keys that apply, folders full of photos open as a gallery, drive LEDs
+  blink while work runs on them, and text is easier to read.
 developer: alexionut.ro
 website: https://share.alexionut.ro
 dependencies: []
