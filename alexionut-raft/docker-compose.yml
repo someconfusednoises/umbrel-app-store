@@ -7,7 +7,7 @@ services:
       APP_PORT: 80
 
   web:
-    image: ghcr.io/someconfusednoises/raft:v0.2.0@sha256:e6381384d2ec0c94f4a643e676c107a71389782218df581b24260a1a3cd6aa43
+    image: ghcr.io/someconfusednoises/raft:v0.2.1@sha256:51d3a4beed4bdf6420191c4a745c02f74f67e3b57d1898f7e3a167c741a7e40b
     user: "1000:1000"
     restart: on-failure
     ports:
