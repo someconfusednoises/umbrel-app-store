@@ -2,16 +2,22 @@ manifestVersion: 1
 id: alexionut-raft
 category: files
 name: Raft
-version: "0.2.1"
+version: "0.3.0"
 tagline: Your Umbrel's files and drives, on one rack
 description: >-
   Raft is a file manager for umbrelOS. Umbrel's storage and every USB drive you plug in sit on
   one rack: browse, upload, preview photos and films, edit text, zip and share links, with live
   drive usage on the home screen.
 releaseNotes: >-
-  Share links with a PIN or password now lock for a minute after 5 wrong tries, and longer if
-  the guessing continues, so a short PIN can no longer be guessed. The drive rack shows every
-  drive straight away, even while one of them is busy copying. The store page has screenshots.
+  Copy and move now run in the background, with a progress panel that shows speed and time
+  left, survives a reload and can be cancelled. Share links got a new page: photos, videos,
+  PDFs and text open right on it, with your note and how long the link lasts. PIN links
+  bring up the number keypad. Folders can get an upload link, so people can send you files
+  without seeing what is already there. Links show how often they were opened and
+  downloaded, and preview properly in chat apps. On phones the drives sit on one row, photos
+  fill the screen and checkboxes appear only after a long press. Also fixed: restoring from
+  the trash of a renamed drive, slow deletes of big folders, Undo after a partly failed
+  delete, and switching language resetting the folder.
 developer: alexionut.ro
 website: https://share.alexionut.ro
 dependencies: []
@@ -22,6 +28,8 @@ gallery:
   - https://raw.githubusercontent.com/someconfusednoises/umbrel-app-store/main/alexionut-raft/gallery/1.jpg
   - https://raw.githubusercontent.com/someconfusednoises/umbrel-app-store/main/alexionut-raft/gallery/2.jpg
   - https://raw.githubusercontent.com/someconfusednoises/umbrel-app-store/main/alexionut-raft/gallery/3.jpg
+  - https://raw.githubusercontent.com/someconfusednoises/umbrel-app-store/main/alexionut-raft/gallery/4.jpg
+  - https://raw.githubusercontent.com/someconfusednoises/umbrel-app-store/main/alexionut-raft/gallery/5.jpg
 path: ""
 defaultUsername: ""
 defaultPassword: ""
